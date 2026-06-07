@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para a minha Daliana ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#070b17;
+color:white;
+overflow-x:hidden;
+}
+
+#stars{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-2;
+background:#070b17;
+}
+
+.star{
+position:absolute;
+background:white;
+border-radius:50%;
+animation:twinkle 4s infinite;
+}
+
+@keyframes twinkle{
+50%{opacity:.2;}
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-family:'Dancing Script',cursive;
+font-size:6rem;
+color:#FFD166;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:1.2rem;
+max-width:700px;
+}
+
+.open-btn{
+margin-top:30px;
+padding:16px 35px;
+font-size:1rem;
+border:none;
+border-radius:40px;
+cursor:pointer;
+background:#FFD166;
+font-weight:bold;
+transition:.3s;
+}
+
+.open-btn:hover{
+transform:scale(1.08);
+}
+
+section{
+padding:80px 20px;
+}
+
+.card{
+max-width:1100px;
+margin:auto;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(10px);
+border-radius:20px;
+padding:40px;
+}
+
+h2{
+text-align:center;
+margin-bottom:30px;
+color:#FFD166;
+}
+
+.counter{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.box{
+background:white;
+color:#111;
+padding:15px;
+border-radius:15px;
+min-width:120px;
+text-align:center;
+}
+
+.box span{
+display:block;
+font-size:2rem;
+font-weight:bold;
+}
+
+.timeline{
+display:grid;
+gap:20px;
+}
+
+.timeline-item{
+padding:20px;
+border-left:3px solid #FFD166;
+background:rgba(255,255,255,.05);
+}
+
+#typedText{
+max-width:900px;
+margin:auto;
+line-height:2;
+font-size:1.15rem;
+white-space:pre-line;
+}
+
+.music-btn{
+position:fixed;
+right:20px;
+bottom:20px;
+width:65px;
+height:65px;
+border:none;
+border-radius:50%;
+font-size:25px;
+cursor:pointer;
+background:#FFD166;
+z-index:999;
+}
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:float 8s linear forwards;
+pointer-events:none;
+}
+
+@keyframes float{
+to{
+transform:translateY(-110vh);
+opacity:0;
+}
+}
+
+.final{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+background:url('img/foto10.jpg') center/cover;
+position:relative;
+}
+
+.final::before{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.55);
+}
+
+.final-content{
+position:relative;
+z-index:2;
+max-width:900px;
+}
+
+.final h1{
+font-family:'Dancing Script';
+font-size:5rem;
+margin-bottom:20px;
+color:#FFD166;
+}
+
+.final p{
+font-size:1.4rem;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:4rem;
+}
+
+.final h1{
+font-size:3rem;
+}
+
+.box{
+min-width:90px;
+}
+
+.box span{
+font-size:1.5rem;
+}
+
+}
+
+
+
+.instagram-carousel{
+    display:flex;
+    overflow-x:auto;
+    gap:20px;
+    padding:10px;
+    cursor:grab;
+    scrollbar-width:none;
+}
+
+.instagram-carousel::-webkit-scrollbar{
+    display:none;
+}
+
+.slide{
+    min-width:320px;
+    max-width:450px;
+    flex-shrink:0;
+}
+
+.slide .polaroid{
+
+    width:100%;
+    height:430px;
+
+    position:relative;
+
+    transform-style:preserve-3d;
+
+    transition:transform .8s;
+
+    cursor:pointer;
+
+}
+
+.slide .polaroid.flipped{
+
+    transform:rotateY(180deg);
+
+}
+
+.slide .polaroid img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:6px;
+}
+.polaroid-front,
+.polaroid-back{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    backface-visibility:hidden;
+
+    background:white;
+
+    border-radius:10px;
+
+    padding:12px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+
+}
+
+.polaroid-front{
+    transform:rotate(var(--angle));
+}
+
+.polaroid-back{
+
+    transform:rotateY(180deg);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    color:#222;
+
+    font-size:1.1rem;
+
+    line-height:1.7;
+
+    padding:30px;
+
+}
+.slide .polaroid p{
+    color:black;
+    text-align:center;
+    margin-top:12px;
+    font-weight:600;
+}
+.envelope-container{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+#envelope{
+
+    position:relative;
+
+    width:260px;
+    height:180px;
+
+    cursor:pointer;
+
+    transition:.8s;
+
+}
+
+.envelope-body{
+
+    position:absolute;
+
+    bottom:0;
+
+    width:100%;
+    height:120px;
+
+    background:#d9b382;
+
+    border-radius:0 0 10px 10px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+
+}
+
+.envelope-top{
+
+    position:absolute;
+
+    top:0;
+
+    width:100%;
+    height:120px;
+
+    background:#e8c89b;
+
+    clip-path:polygon(
+        0 0,
+        50% 100%,
+        100% 0
+    );
+
+    transform-origin:top;
+
+    transition:1s;
+
+}
+
+.seal{
+
+    position:absolute;
+
+    left:50%;
+    top:80px;
+
+    transform:translateX(-50%);
+
+    width:50px;
+    height:50px;
+
+    border-radius:50%;
+
+    background:#c0392b;
+
+    color:white;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:22px;
+
+    z-index:5;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+}
+
+#envelope.open .envelope-top{
+
+    transform:rotateX(180deg);
+
+}
+
+#envelope.open{
+
+    transform:translateY(-30px);
+
+}
+
+/* corpo do envelope */
+
+#envelope::before{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:#e3c89f;
+
+    clip-path:polygon(
+        0 0,
+        50% 55%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+}
+
+/* tampa */
+
+#envelope::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:#cda977;
+
+    clip-path:polygon(
+        0 0,
+        50% 60%,
+        100% 0
+    );
+
+    transform-origin:top;
+
+    transition:1s;
+
+    z-index:5;
+
+}
+
+/* abre a tampa */
+
+#envelope.open::after{
+
+    transform:rotateX(180deg);
+
+}
+
+/* selo */
+
+.seal{
+
+    position:absolute;
+
+    top:75px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:60px;
+    height:60px;
+
+    background:#b22222;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+    font-size:28px;
+
+    z-index:10;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+
+}
+
+#letterPaper{
+
+    width:90%;
+    max-width:850px;
+
+    background:
+    linear-gradient(
+        #f7eed4,
+        #e7d5ac
+    );
+
+    color:#3a2a18;
+
+    padding:40px;
+
+    border-radius:12px;
+
+    display:none;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:2rem;
+
+    line-height:1.8;
+
+    position:relative;
+
+    transform:translateY(150px);
+
+    opacity:0;
+
+}
+
+@keyframes paperRise{
+
+    0%{
+        opacity:0;
+        transform:translateY(150px);
+    }
+
+    40%{
+        opacity:1;
+        transform:translateY(40px);
+    }
+
+    100%{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+#letterPaper{
+
+    width:90%;
+    max-width:850px;
+
+    background:
+    linear-gradient(
+        #f8f1dc,
+        #efe2be
+    );
+
+    color:#3d2c1d;
+
+    border-radius:10px;
+
+    padding:40px;
+
+    margin-top:-30px;
+
+    display:none;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.35);
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:2rem;
+
+    line-height:1.8;
+
+}#loginScreen{
+
+    position:fixed;
+    inset:0;
+
+    background:#070b17;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+.login-card{
+
+    width:90%;
+    max-width:500px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(12px);
+
+    padding:50px;
+
+    border-radius:20px;
+
+    box-shadow:0 0 30px rgba(255,209,102,.15);
+
+}
+
+.login-card h1{
+
+    font-family:'Dancing Script',cursive;
+
+    color:#FFD166;
+
+    font-size:3rem;
+
+    margin-bottom:10px;
+
+}
+
+.login-card p{
+
+    margin-bottom:25px;
+
+    opacity:.9;
+
+}
+
+.login-card input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    text-align:center;
+
+    font-size:1.1rem;
+
+    margin-bottom:20px;
+
+}
+
+.login-card button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    background:#FFD166;
+
+    font-weight:bold;
+
+    font-size:1rem;
+
+    transition:.3s;
+
+}
+
+.login-card button:hover{
+
+    transform:scale(1.03);
+
+}
+
+#errorMsg{
+
+    display:block;
+
+    margin-top:15px;
+
+    color:#ff7675;
+
+    font-size:.95rem;
+
+}
+</style>
+</head>
+<body>
+    <div id="loginScreen">
+
+    <div class="login-card">
+
+        <h1>Nosso Segredo❤️</h1>
+
+        <p>
+            <p>
+Qual foi o dia em que nossas vidas mudaram para sempre?
+</p>
+        </p>
+
+        <input
+    type="text"
+    id="passwordInput"
+    placeholder="DD/MM/AAAA"
+    maxlength="10"
+>
+
+        <button onclick="checkPassword()">
+            Entrar
+        </button>
+
+        <span id="errorMsg"></span>
+
+    </div>
+
+</div>
+
+<div id="stars"></div>
+
+<audio id="music"></audio>
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<section class="hero">
+
+<h1>Para a minha Daliana ❤️</h1>
+
+<p>
+Uma pequena parte do tamanho do meu amor por você.
+</p>
+
+<button class="open-btn" onclick="startExperience()">
+❤️Abrir Nossa História❤️
+</button>
+
+</section>
+
+<section id="tempo">
+
+<div class="card">
+
+<h2>⏳ Nossa História Começou Há</h2>
+
+<div class="counter">
+
+<div class="box">
+<span id="years">0</span>
+Anos
+</div>
+
+<div class="box">
+<span id="months">0</span>
+Meses
+</div>
+
+<div class="box">
+<span id="days">0</span>
+Dias
+</div>
+
+<div class="box">
+<span id="hours">0</span>
+Horas
+</div>
+
+<div class="box">
+<span id="minutes">0</span>
+Min
+</div>
+
+<div class="box">
+<span id="seconds">0</span>
+Seg
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>🌹 Nossa Linha do Tempo</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+❤️ 12/06 - O dia que me tornei mais feliz!
+</div>
+
+<div class="timeline-item">
+💬 Nossas primeiras conversas intermináveis
+</div>
+
+<div class="timeline-item">
+🥰 Os primeiros momentos especiais
+</div>
+
+<div class="timeline-item">
+📸 As memórias que colecionamos juntos
+</div>
+
+<div class="timeline-item">
+✨ E muitas histórias ainda estão por vir...
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>📸 Nossos Momentos</h2>
+
+<div class="instagram-carousel">
+
+<div class="slide">
+<div class="polaroid" style="--angle:-4deg;">
+<div class="polaroid-front">
+<img src="img/foto1.jpg">
+<p>Nossa viagem ❤️</p>
+</div>
+<div class="polaroid-back">
+A viagem mais especial de toda a minha vida ❤️
+</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="polaroid" style="--angle:3deg;">
+<div class="polaroid-front">
+<img src="img/foto2.jpg">
+<p>Nossa paisagem ❤️</p>
+</div>
+<div class="polaroid-back">
+Cada instante ao seu lado se transformou em uma lembrança inesquecível. ❤️
+</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="polaroid" style="--angle:-2deg;">
+<div class="polaroid-front">
+<img src="img/foto3.jpg">
+<p>Nosso São João ❤️</p>
+</div>
+<div class="polaroid-back">
+Cada momento com você se transforma em uma lembrança inesquecivel. ❤️
+</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="polaroid" style="--angle:5deg;">
+<div class="polaroid-front">
+<img src="img/foto4.jpg">
+<p>Momentos especiais ❤️</p>
+</div>
+<div class="polaroid-back">
+Casando amigos, não vejo a hora de estar casando com você. ❤️
+</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="polaroid" style="--angle:-5deg;">
+<div class="polaroid-front">
+<img src="img/foto5.jpg">
+<p>Meu lugar favorito ❤️</p>
+</div>
+<div class="polaroid-back">
+Meu lugar favorito sempre será ao seu lado. ❤️
+</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="polaroid" style="--angle:2deg;">
+<div class="polaroid-front">
+<img src="img/foto6.jpg">
+<p>Nosso amor ❤️</p>
+</div>
+<div class="polaroid-back">
+Você tornou meus dias mais leves e muito mais felizes. ❤️
+</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="polaroid" style="--angle:-3deg;">
+<div class="polaroid-front">
+<img src="img/foto7.jpg">
+<p>Memórias ❤️</p>
+</div>
+<div class="polaroid-back">
+Acho que deveriamos imitar a foto e nos beijar. 😏
+</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="polaroid" style="--angle:4deg;">
+<div class="polaroid-front">
+<img src="img/foto8.jpg">
+<p>Você ❤️</p>
+</div>
+<div class="polaroid-back">
+Entre bilhões de pessoas, eu tive a sorte de encontrar você. ❤️
+</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="polaroid" style="--angle:-2deg;">
+<div class="polaroid-front">
+<img src="img/foto9.jpg">
+<p>Nós ❤️</p>
+</div>
+<div class="polaroid-back">
+Nossa história é uma das coisas mais bonitas que já aconteceram na minha vida. ❤️
+</div>
+</div>
+</div>
+
+<div class="slide">
+<div class="polaroid" style="--angle:3deg;">
+<div class="polaroid-front">
+<img src="img/foto10.jpg">
+<p>Para sempre ❤️</p>
+</div>
+<div class="polaroid-back">
+E este é apenas mais um capítulo da nossa história. Eu te amo. ❤️
+</div>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>💌 Uma Carta Para Você</h2>
+
+<div class="envelope-container">
+
+<div id="envelope" onclick="openLetter()">
+
+<div class="envelope-top"></div>
+
+<div class="envelope-body"></div>
+
+<div class="seal">❤️</div>
+
+</div>
+
+<div id="letterPaper">
+<div id="typedText"></div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="final">
+
+<div class="final-content">
+
+<h1>Eu Te Amo ❤️</h1>
+
+<p>
+Se eu pudesse escolher mil vezes com quem viver,
+eu escolheria você em todas elas.
+<br><br>
+Feliz Dia dos Namorados, meu amor.
+</p>
+
+</div>
+
+</section>
+
+<script>
+
+/* ESTRELAS */
+
+for(let i=0;i<150;i++){
+
+const star=document.createElement('div');
+star.className='star';
+
+star.style.width=Math.random()*3+'px';
+star.style.height=star.style.width;
+
+star.style.left=Math.random()*100+'vw';
+star.style.top=Math.random()*100+'vh';
+
+star.style.animationDuration=
+(Math.random()*5+2)+'s';
+
+document.getElementById('stars')
+.appendChild(star);
+
+}
+
+/* CORAÇÕES */
+
+setInterval(()=>{
+
+const heart=document.createElement('div');
+
+heart.className='heart';
+
+heart.innerHTML='❤️';
+
+heart.style.left=Math.random()*100+'vw';
+
+heart.style.fontSize=
+(Math.random()*20+15)+'px';
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+
+},500);
+
+/* MÚSICA */
+
+const music=document.getElementById('music');
+const playlist = [
+    'bb-garupa.mp3',
+    'Tribalistas-Velha Infância.mp3',
+    'Aliança-Tribalistas.mp3'
+];
+
+let currentTrack = 0;
+
+music.src = playlist[currentTrack];
+
+music.addEventListener('ended', () => {
+
+    currentTrack++;
+
+    if(currentTrack >= playlist.length){
+        currentTrack = 0; // volta para a primeira
+    }
+
+    music.src = playlist[currentTrack];
+
+    music.play();
+
+});
+function toggleMusic(){
+
+if(music.paused){
+music.play();
+}else{
+music.pause();
+}
+
+}
+
+function startExperience(){
+
+music.play().catch(()=>{});
+
+document.getElementById('tempo')
+.scrollIntoView({
+behavior:'smooth'
+});
+
+}
+
+/* CRONÔMETRO */
+
+const startDate =
+new Date('2023-06-12T18:00:00');
+
+function updateCounter(){
+
+const now = new Date();
+
+let years = now.getFullYear() - startDate.getFullYear();
+let months = now.getMonth() - startDate.getMonth();
+let days = now.getDate() - startDate.getDate();
+
+if(days < 0){
+months--;
+const prevMonth =
+new Date(now.getFullYear(),
+now.getMonth(),0).getDate();
+days += prevMonth;
+}
+
+if(months < 0){
+years--;
+months += 12;
+}
+
+const diff = now - startDate;
+
+const hours =
+Math.floor(diff/(1000*60*60)) % 24;
+
+const minutes =
+Math.floor(diff/(1000*60)) % 60;
+
+const seconds =
+Math.floor(diff/1000) % 60;
+
+document.getElementById('years').innerText=years;
+document.getElementById('months').innerText=months;
+document.getElementById('days').innerText=days;
+document.getElementById('hours').innerText=hours;
+document.getElementById('minutes').innerText=minutes;
+document.getElementById('seconds').innerText=seconds;
+
+}
+
+setInterval(updateCounter,1000);
+updateCounter();
+
+/* CARTA */
+
+const message = `
+
+Oi, Amor!
+Quando estiver lendo essa cartinha, espero que esteja sentada confortavelmente, e que você tenha gostado da minha surpresa, porque deu muito, muito trabalho para fazer kkkk.
+
+Hoje completamos 3 anos de história, e eu queria fazer algo especial para celebrar esse dia tão importante para nós. ❤️
+Depois da nossa primeira mensagem, quem imaginaria onde iriamos chegar? Foram tantas mensagens, conversas, risadas, momentos especiais e memórias incríveis que construímos juntos. Cada instante ao seu lado se tornou uma lembrança inesquecível, e eu sou tão grato por ter você na minha vida.
+Com você aprendi a ser quem sou hoje, e a cada dia que passa, eu me apaixono mais por você. Você é a pessoa mais incrível que eu já conheci, e eu me sinto tão sortudo por ter encontrado você entre bilhões de pessoas.
+Foram muitos e muitos momentos especiais, e eu sei que ainda temos muitos mais para viver juntos. Eu mal posso esperar para continuar construindo nossa história, criando novas memórias e vivendo novas aventuras ao seu lado.
+Que o nosso Senhor Jesus Cristo continue abençoando nossa união, e que possamos celebrar muitos e muitos anos de amor.
+Quero agradecer por sempre estar ao meu lado, por me apoiar, por me fazer rir e por ser a pessoa maravilhosa que você é. Eu te amo mais do que palavras podem expressar, e eu estou tão feliz por ter você como minha namorada.
+Só quero dizer que eu te amo, e que eu estou ansioso para o futuro que vamos construir juntos, não vejo a hora de construir nossa família, casar com você, e viver uma vida cheia de amor.
+Obrigado por ser a melhor namorada do mundo, e por fazer cada dia ao seu lado tão especial. Eu te amo mais do que tudo, e eu estou tão feliz por ter você na minha vida.
+
+Feliz Dia dos Namorados, meu amor!❤️
+`;
+
+let index = 0;
+let started = false;
+
+function openLetter(){
+
+    if(started) return;
+
+    started = true;
+
+    document
+        .getElementById('envelope')
+        .classList.add('open');
+
+    setTimeout(()=>{
+
+        const paper =
+        document.getElementById('letterPaper');
+
+        paper.style.display = 'block';
+
+        paper.style.animation =
+        'paperRise 1.8s ease forwards';
+
+        setTimeout(()=>{
+
+            typeWriter();
+
+        },1500);
+
+    },700);
+
+}
+
+function typeWriter(){
+
+    if(index < message.length){
+
+        document.getElementById("typedText")
+            .innerHTML += message.charAt(index);
+
+        index++;
+
+        setTimeout(typeWriter,35);
+
+    }
+
+}
+
+const slider = document.querySelector('.instagram-carousel');
+
+let isDown = false;
+let startX;
+let scrollLeft;
+
+slider.addEventListener('mousedown', (e) => {
+    isDown = true;
+    slider.style.cursor = 'grabbing';
+    startX = e.pageX - slider.offsetLeft;
+    scrollLeft = slider.scrollLeft;
+});
+
+slider.addEventListener('mouseleave', () => {
+    isDown = false;
+    slider.style.cursor = 'grab';
+});
+
+slider.addEventListener('mouseup', () => {
+    isDown = false;
+    slider.style.cursor = 'grab';
+});
+
+slider.addEventListener('mousemove', (e) => {
+    if (!isDown) return;
+
+    e.preventDefault();
+
+    const x = e.pageX - slider.offsetLeft;
+    const walk = (x - startX) * 2;
+
+    slider.scrollLeft = scrollLeft - walk;
+});
+document.querySelectorAll('.polaroid').forEach(card=>{
+
+    card.addEventListener('click',()=>{
+
+        card.classList.toggle('flipped');
+
+    });
+
+});function checkPassword(){
+
+    const password =
+    document.getElementById('passwordInput')
+    .value.trim();
+
+    if(password === "12/06/2023"){
+
+        document.getElementById('loginScreen')
+        .style.display = "none";
+
+    }else{
+
+        document.getElementById('errorMsg')
+        .innerText =
+        "Data incorreta ❤️";
+
+    }
+
+}
+
+document
+.getElementById('passwordInput')
+.addEventListener('keypress', function(e){
+
+    if(e.key === 'Enter'){
+
+        checkPassword();
+
+    }
+
+});const passwordInput =
+document.getElementById('passwordInput');
+
+passwordInput.addEventListener('input', function(e){
+
+    let value = e.target.value
+        .replace(/\D/g,'');
+
+    if(value.length > 2){
+        value =
+        value.substring(0,2) +
+        '/' +
+        value.substring(2);
+    }
+
+    if(value.length > 5){
+        value =
+        value.substring(0,5) +
+        '/' +
+        value.substring(5);
+    }
+
+    e.target.value = value;
+
+});
+</script>
+
+</body>
+
+</html>
